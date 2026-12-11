@@ -1,0 +1,8 @@
+---
+services:
+  rabbit:
+    image: rabbitmq:4-management
+    container_name: rabbit
+    ports:
+      - "5672:5672"     # AMQP
+      - "15672:15672"   # trang quản trị: guest / guest
